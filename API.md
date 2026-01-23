@@ -1,4 +1,3 @@
-# Core API (Core, V1 & V3) and version notes
 
 This page documents the public Core API surface and how V3 maps to the legacy API in this codebase.
 

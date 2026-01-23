@@ -1,4 +1,3 @@
-# Mediums (implementations & overview)
 
 This page summarizes each medium implementation, responsibilities, and where to find the code.
 
@@ -70,7 +69,8 @@ I can't really find any implementations on this.
 
 **BLE L2CAP (LE Connection-Oriented Channels)**
 
-Has some quirks with requiring pairing/bonding. Doesn't really suit the 'it just works' paradigm when you need to pair each time you send a file does it?
+Has some quirks with requiring pairing/bonding with linux. Doesn't really suit the 'it just works' paradigm when you need to pair each time you send a file does it?
+
 - Code locations:
   - `connections/implementation/ble_l2cap_endpoint_channel.h` / `.cc` (BleL2capEndpointChannel wraps platform L2CAP sockets into an EndpointChannel)
   - `connections/implementation/mediums/ble_v2/ble_l2cap_packet.*` and `connections/implementation/mediums/ble_v2.cc` (L2CAP packet handling and BLE v2 integration)
@@ -80,5 +80,4 @@ Has some quirks with requiring pairing/bonding. Doesn't really suit the 'it just
   - Feature flag: `connections/implementation/flags/nearby_connections_feature_flags.h` (kEnableBleL2cap)
 - Notes:
   - L2CAP CoC is modelled as an EndpointChannel that uses a PSM (protocol service multiplexer) when creating server sockets or connecting.
-  - Although the platform layer exposes lower-security options, Linux/BlueZ and kernel configurations often require pairing/bonding for L2CAP CoC; behavior depends on kernel/BlueZ version and bluetoothd configuration.
-  - If you plan to enable or test BLE L2CAP on Linux, verify kernel support, BlueZ version, and system-level policies that may enforce bonding.
+  - Although the platform layer exposes lower-security options, Linux/BlueZ and kernel configurations often require pairing/bonding for L2CAP CoC.

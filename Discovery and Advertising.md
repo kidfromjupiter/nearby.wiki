@@ -1,4 +1,3 @@
-# Discovery & Advertising
 
 This page explains how advertising and discovery are implemented and wired into the Core API.
 

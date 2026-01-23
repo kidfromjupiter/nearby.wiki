@@ -1,5 +1,3 @@
-Feature Flags
-=============
 
 This page documents the platform FeatureFlags (FeatureFlags::Flags) defined in
 internal/platform/feature_flags.h and their default values. These flags control

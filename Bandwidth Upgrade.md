@@ -1,4 +1,3 @@
-# Bandwidth Upgrade (BWU)
 
 This document summarizes how Nearby Connections negotiates and performs bandwidth upgrades (e.g. Bluetooth -> Wi‑Fi).
 
