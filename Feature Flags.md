@@ -1,6 +1,6 @@
 
-This page documents the platform FeatureFlags (FeatureFlags::Flags) defined in
-internal/platform/feature_flags.h and their default values. These flags control
+This page documents the platform `FeatureFlags (FeatureFlags::Flags)` defined in
+`internal/platform/feature_flags.h` and their default values. These flags control
 runtime behavior used across mediums, BWU logic, multiplexing, and other
 platform behaviors.
 

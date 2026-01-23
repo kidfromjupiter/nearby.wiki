@@ -31,3 +31,4 @@ This page provides a concise architecture-level overview of Nearby Connections a
 - [[Discovery and Advertising]]
 - [[API]]
 - [[Mediums]]
+- [[Testing and Methodologies]]
