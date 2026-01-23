@@ -31,5 +31,5 @@ This page provides a concise architecture-level overview of Nearby Connections a
 - [[Discovery and Advertising]]
 - [[API]]
 - [[Mediums]]
-- [[Testing and Methodologies]] 
+- [[Testing and Implementations]] 
 	- There are some implementations you can test drive here. There is an apk you can install for the android side that is prebuilt. But for the linux side of things, you'll have to setup a dev environment and build it using bazel. 

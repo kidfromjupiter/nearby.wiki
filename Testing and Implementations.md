@@ -1,5 +1,3 @@
-# Testing and Implementations
-
 ## Current status (Linux)
 - There are not many unit tests defined for the Linux implementation right now.
 - Testing is currently conducted manually.
