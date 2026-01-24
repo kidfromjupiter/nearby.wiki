@@ -57,6 +57,7 @@ This page summarizes each medium implementation, responsibilities, and where to 
 **Wi‑Fi Aware (Wi‑Fi NAN)**
 
 I can't really find any implementations on this. 
+*BUT* it should be implementable. Since both android and linux uses the same `wpa_supplicant` under the hood and `wpa_supplicant` implements wifi aware. 
 - Code locations (protocol & error enums, frame mappings):
   - `proto/connections_enums.proto` (Medium enum includes WIFI_AWARE)
   - `proto/errorcode/error_code_enums.proto` (Wi‑Fi Aware error/result codes)
