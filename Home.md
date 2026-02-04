@@ -33,3 +33,9 @@ This page provides a concise architecture-level overview of Nearby Connections a
 - [[Mediums]]
 - [[Testing and Implementations]] 
 	- There are some implementations you can test drive here. There is an apk you can install for the android side that is prebuilt. But for the linux side of things, you'll have to setup a dev environment and build it using bazel. 
+
+## What I'm working on next
+
+Next I'd like to focus on creating a long-lived service for Linux that can accept Nearby Connections continuously (vs. one-off test binaries).
+
+Before I add more features, I want to improve reliability and error recovery in the Linux platform layer. Right now there are some deadlocks when closing L2CAP sockets (among other issues). I'd like to fix those first so the service can run unattended without getting wedged.
